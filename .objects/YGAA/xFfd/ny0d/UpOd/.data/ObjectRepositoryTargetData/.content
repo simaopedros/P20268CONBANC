@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qm1l4ZstN0aHXdW92OGmPw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/login" CVScreenId="c0fe8583-b10c-44dd-b293-8ef3d35c9388" CvElementArea="1222, 681, 180, 71" CvTextArea="1285, 706, 55, 18" CvTextArgument="Entrar" CvType="Button" DesignTimeRectangle="1225, 684, 175, 67" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="ead5b65b-2b1e-4646-8a0b-b9c8e9fbb547" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="379ab44686a4bb8cf52a668b88a1a56e.png" xmlns="">0I1LIyaMii0u4rTEYDxUKhQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

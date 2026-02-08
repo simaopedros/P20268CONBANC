@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5BZ7kEw-hkaD14E6G1GQBg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/login" CVScreenId="c0fe8583-b10c-44dd-b293-8ef3d35c9388" CvElementArea="1021, 567, 583, 56" CvType="InputBox" DesignTimeRectangle="1023, 569, 580, 53" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='password' class='sc-kdBSHD cyNDOI password' aaname='Senha:' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ceffb950-da09-435a-a02c-5cc1ba1dd2d0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c0fe8583-b10c-44dd-b293-8ef3d35c9388" CvTextArea="1021, 539, 57, 17" CvTextArgument="Senha:" CvType="Text" DesignTimeRectangle="1023, 536, 56, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Senha:' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Senha:' /&gt;" Guid="0307e3c4-1520-4200-ada8-03d2345c034e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8de285bc16e3e9ea6af03bd779889f8a.png" xmlns="">0mKG9hoyeSEmZE0T0ddwd5Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

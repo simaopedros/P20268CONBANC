@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DWX9408Uq0isUJIcIrARCg" Reference="LQVFNAUqrUK2_b-wQBVgdA/6TkoJePuxEOwY1xh1qamsQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="534f047f-2a00-42d7-921d-21723cf89939" CvElementArea="597, 415, 137, 47" CvTextArea="616, 429, 97, 17" CvTextArgument="06/11/2025" CvType="Button" DesignTimeRectangle="600, 418, 132, 42" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;webctrl class='bankReconciliationTransactionsTableItem' idx='&quot;+(int_varPosicaoClick+1).ToString+&quot;' parentid='gwt' tag='DIV' /&gt;&quot;]" Guid="89deade0-c385-46f7-8f79-7af92ade41ca" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2f22d0de8b309df188e32d49d5c56e7e.png" xmlns="">01gyw4dQfCE-ewyNTZQlyVg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScroll</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

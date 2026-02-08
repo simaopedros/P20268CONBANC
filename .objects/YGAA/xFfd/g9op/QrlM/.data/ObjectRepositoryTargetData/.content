@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="inh1k3PYsEe4LN0lECTZHQ" Reference="LQVFNAUqrUK2_b-wQBVgdA/QrlMtZic7EO3OUvrpmWy9w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app" DesignTimeRectangle="509, 205, 85, 55" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='y-table-column' parentid='gwt' tag='DIV' /&gt;" Guid="e6572c2d-c4d5-4992-a92c-fb3067eacb6f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="86b44767ba10b35e2fb40cad35329b63.png" xmlns="">06f8OCoqvCEu3A1oOBeYURA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

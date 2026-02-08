@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Plano de contas",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "KEDqsP3g1ESgLae2205ULw",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/KEDqsP3g1ESgLae2205ULw",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/g9opA4C0CUy2OwlizhHgMA",
+  "Created": "2026-02-01T22:11:02.1151562Z",
+  "Updated": "2026-02-01T22:11:02.1151562Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

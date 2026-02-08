@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Lançamentos conciliados…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "3KxpZ3jQaUi5t_yHCfIb2A",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/3KxpZ3jQaUi5t_yHCfIb2A",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/qV6ipQZu20iC-FPe8kUg4Q",
+  "Created": "2026-02-08T16:08:14.3469076Z",
+  "Updated": "2026-02-08T16:08:14.3469076Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

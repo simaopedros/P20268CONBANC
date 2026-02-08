@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gUdKVTVUGU6i7Yynub7WEg" Reference="LQVFNAUqrUK2_b-wQBVgdA/u7ix7qtVgkySAbgVs8Ri-A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="4d69bd4a-5665-4ea7-ab9e-16fbcb570d09" CvElementArea="561, 409, 152, 37" CvTextArea="571, 419, 371, 17" CvTextArgument="Escolher ficheiro Nenhum ficheiro selecionado" CvType="Button" DesignTimeRectangle="550, 399, 838, 59" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='file' class='y-upload-file' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="34dc8e73-61a4-4f64-825e-8e9e0c3088fc" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="4d69bd4a-5665-4ea7-ab9e-16fbcb570d09" CvTextArea="547, 370, 155, 18" CvTextArgument="Selecione O arquivo" CvType="Text" DesignTimeRectangle="550, 366, 838, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Selecione o arquivo' class='y-field-label' parentid='gwt' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='Selecione o arquivo' /&gt;" Guid="9208f6bc-3d0d-4155-847d-75dd9ccfebac" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6f5f6901dbdc0e2eaa5be44788c5e2ec.png" xmlns="">0ZXPkhwpd00uqUt5hOVkuIQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

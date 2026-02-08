@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Entrada",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "eaZWWjvSCUq2_tIXlPaS5w",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/eaZWWjvSCUq2_tIXlPaS5w",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/g9opA4C0CUy2OwlizhHgMA",
+  "Created": "2026-02-08T02:09:01.7929113Z",
+  "Updated": "2026-02-08T02:09:01.7929113Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

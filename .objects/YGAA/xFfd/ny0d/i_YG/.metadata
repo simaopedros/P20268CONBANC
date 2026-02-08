@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Selecione um banco",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "i_YGmPi9Qka-KhocDFD-YA",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/i_YGmPi9Qka-KhocDFD-YA",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/ny0dfUwq-U-KNVTPZQo8jg",
+  "Created": "2026-01-31T20:04:06.0169258Z",
+  "Updated": "2026-01-31T20:04:06.0169258Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

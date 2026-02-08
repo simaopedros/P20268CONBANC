@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="C6h4vLjes0WxWCclUobWRQ" Reference="LQVFNAUqrUK2_b-wQBVgdA/MeHM8prwtEKWhDl6dBa8ew" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="c98a6caf-923e-40de-8a63-56a6bcb71cda" DesignTimeRectangle="528, 272, 46, 46" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;webctrl aaname='&quot; &amp; var_strDescricao &amp; &quot;' parentid='gwt' tag='INPUT' type='text' /&gt;&quot;]" Guid="04c6de8a-5667-4693-85d2-21bf5f3fa548" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAALeSURBVGhD7ZdPaNNQHMe7MqfTyRxDpG7zD+rEHUWG7qDgxT/oJropQ2V68OBJwYsK7qAgehFEPAkiOymITPTgwT8DJ6KiQ1DRtjZdu7ayWlhb19mm7ZP3oGV535cladLgIIcPlLzv7/f7JKTJi8v7K0/mIy7+wHzBEbcbR9xuHHG7ccQVRHMk9OQ1CT0dJd6YjOsWYL14JEumd+4ixOVipPf0sBOBnEksF48PXitLl4gPXoecWSwV//k1RgoNS0GcHqNrfN4MloonjwyAdIlk/0nIm8Ey8fHnH0FWQU0Ny/B1lWKZ+MzmTpTloBm+rlIsEY/dugeSasRuD0F9JZgW90kpkm9eDoJqyCs8rIbvYxTT4okzF0CO3hKZbdsZolsocfYi9DGKKXHpvY8Ua2sVUpnOLsjNbNmqyBQX1BHpgx9yRjAl/md3N1xNKsnnRFc9vfcA5IxQsfjEg2cgQ8lu7IBsdsMmyFHCw68gq5fKxCNZklu7HkQo8so2yMueFsixk2zvYL34vB4qEp+8cgMkShQal0G+sKQBciUmr96EvB4Mi/t/xIX7kTJut7ImmsPMLAqNTawnP0cLw+JTx0/BcB5/IFnO+70JWOeZOnEa5mhhSHz85RgMFSG9/V6uCY5+gXXA7SbBkc8wby4MidNnNAwVILesKr+A6G9+XUSmawfMmwvd4tE792GYGqmew0R652Wk9x2CdTWidx/CXDV0iftC00T2tMIgEfSZPftTzTfxl+Ta1kBOhNy6ms3i54vQJZ44dwmGqJE62A/16e4+yKnx+/xlqBehKR74JLG9BT9Ajey6duWXfTSn+rISUVxUTwJj4+DBoyme6jsGzbVI9R5lm6jgm28kvb8X1rXQ85mnKV6sXwyNq02+qRk8eDTF6d6Db1xtRBs1Hk3xyNAwe0HwzatFsW4hCT8eAQ8eTXEKfR6HH72wBT1/TIou8f8RR9xuHHG7ccTtxhG3m38BSgZtg9NFVQAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Image" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="2">
+          <Target CVScreenId="c98a6caf-923e-40de-8a63-56a6bcb71cda" CvElementArea="892, 273, 882, 42" CvType="InputBox" DesignTimeRectangle="892, 273, 880, 43" ElementType="InputBox" Guid="445cbb4e-8e17-4d60-bd3b-eca14e8aef7c" SearchSteps="Selector, CV" />
+          <Target CVScreenId="fe5297ba-4026-4d5b-899f-fb5b0ea99137" CvElementArea="1783, 271, 128, 47" CvTextArea="1822, 285, 47, 18" CvType="Text" DesignTimeRectangle="1784, 271, 127, 47" ElementType="InputBox" Guid="35e2b8d7-c133-4982-8511-31f42294a479" SearchSteps="CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.RegionOffset>
+        <RegionOffset Height="0" Position="Center" Width="0" X="0" Y="0" />
+      </TargetAnchorable.RegionOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="93204c038b627878fc438c5d45cefd8e.png" xmlns="">0odeHgMrCN0ahSgIwIwVGKA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

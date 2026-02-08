@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XsD3D5rX1UyI6nJ6FMFY0g" Reference="LQVFNAUqrUK2_b-wQBVgdA/jXUfaAJUkkaWL8x1Krtjhg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="69f270f6-683a-4d40-b917-6c0d10e2bbc9" DesignTimeRectangle="528, 272, 46, 46" ElementVisibilityArgument="Interactive" Guid="30ccec3e-b7f4-4eae-9a96-bb741c8d4847" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAALeSURBVGhD7ZdPaNNQHMe7MqfTyRxDpG7zD+rEHUWG7qDgxT/oJropQ2V68OBJwYsK7qAgehFEPAkiOymITPTgwT8DJ6KiQ1DRtjZdu7ayWlhb19mm7ZP3oGV535cladLgIIcPlLzv7/f7JKTJi8v7K0/mIy7+wHzBEbcbR9xuHHG7ccQVRHMk9OQ1CT0dJd6YjOsWYL14JEumd+4ixOVipPf0sBOBnEksF48PXitLl4gPXoecWSwV//k1RgoNS0GcHqNrfN4MloonjwyAdIlk/0nIm8Ey8fHnH0FWQU0Ny/B1lWKZ+MzmTpTloBm+rlIsEY/dugeSasRuD0F9JZgW90kpkm9eDoJqyCs8rIbvYxTT4okzF0CO3hKZbdsZolsocfYi9DGKKXHpvY8Ua2sVUpnOLsjNbNmqyBQX1BHpgx9yRjAl/md3N1xNKsnnRFc9vfcA5IxQsfjEg2cgQ8lu7IBsdsMmyFHCw68gq5fKxCNZklu7HkQo8so2yMueFsixk2zvYL34vB4qEp+8cgMkShQal0G+sKQBciUmr96EvB4Mi/t/xIX7kTJut7ImmsPMLAqNTawnP0cLw+JTx0/BcB5/IFnO+70JWOeZOnEa5mhhSHz85RgMFSG9/V6uCY5+gXXA7SbBkc8wby4MidNnNAwVILesKr+A6G9+XUSmawfMmwvd4tE792GYGqmew0R652Wk9x2CdTWidx/CXDV0iftC00T2tMIgEfSZPftTzTfxl+Ta1kBOhNy6ms3i54vQJZ44dwmGqJE62A/16e4+yKnx+/xlqBehKR74JLG9BT9Ajey6duWXfTSn+rISUVxUTwJj4+DBoyme6jsGzbVI9R5lm6jgm28kvb8X1rXQ85mnKV6sXwyNq02+qRk8eDTF6d6Db1xtRBs1Hk3xyNAwe0HwzatFsW4hCT8eAQ8eTXEKfR6HH72wBT1/TIou8f8RR9xuHHG7ccTtxhG3m38BSgZtg9NFVQAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Image" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="69f270f6-683a-4d40-b917-6c0d10e2bbc9" CvElementArea="892, 273, 882, 42" CvType="InputBox" DesignTimeRectangle="889, 268, 891, 55" ElementType="InputBox" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='7' parentid='gwt' tag='DIV' /&gt;" Guid="3a1b192c-7852-41f9-b9e8-80375103af01" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b0a2a63e6bbe5b20183b20a688e2830a.png" xmlns="">0WHivKGH8oEeMq82dwLjReg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

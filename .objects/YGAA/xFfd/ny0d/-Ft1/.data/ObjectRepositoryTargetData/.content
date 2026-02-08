@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="n8rJ_FDvAkq76VF7BnSoZw" Reference="LQVFNAUqrUK2_b-wQBVgdA/-Ft1s_ixJUKATkW8OPeohA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="96773fe3-c7b0-4750-98f4-171ca19aacf2" CvElementArea="892, 273, 881, 42" CvType="InputBox" DesignTimeRectangle="895, 274, 877, 42" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;webctrl aaname='&quot;+var_strDescricao+&quot;' parentid='gwt' tag='INPUT' type='text' /&gt;&quot;]" Guid="4b0eca90-5e17-4361-ac1c-3443fe629d22" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="96773fe3-c7b0-4750-98f4-171ca19aacf2" CvElementArea="1783, 271, 129, 47" CvTextArea="1822, 285, 47, 18" CvTextArgument="[var_strValor]" CvType="Button" DesignTimeRectangle="1786, 274, 123, 42" ElementType="InputBox" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;input' idx='4' parentid='gwt' tag='INPUT' type='text' /&gt;" Guid="1ddf9311-af59-42f1-b0e4-21c7ec44118b" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c2ee5f12ad87df59fb92ed5c2d05beec.png" xmlns="">0r8mseaYvikKlrA79NVxHQQ</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="var_strValor" />
+    </scg:List>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

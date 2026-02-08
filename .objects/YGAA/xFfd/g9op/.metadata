@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome yampa - A Inteligência Financeira do s(1)",
+  "Type": "Screen",
+  "Id": "g9opA4C0CUy2OwlizhHgMA",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/g9opA4C0CUy2OwlizhHgMA",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/xFfdPiomoUueZuqTsHfmjQ",
+  "Created": "2026-01-31T20:23:57.1221235Z",
+  "Updated": "2026-01-31T20:23:57.1221235Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

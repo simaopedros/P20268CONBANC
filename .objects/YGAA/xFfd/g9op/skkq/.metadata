@@ -1,0 +1,13 @@
+﻿{
+  "Name": "StatusData realizadaTip…",
+  "Type": "Element",
+  "Id": "skkqdRcsok6W5LlQvHMNlw",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/skkqdRcsok6W5LlQvHMNlw",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/g9opA4C0CUy2OwlizhHgMA",
+  "Created": "2026-02-01T00:10:16.5294567Z",
+  "Updated": "2026-02-01T00:10:16.5294567Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="LPZgouUL3E65bVsXRzUttA" Reference="LQVFNAUqrUK2_b-wQBVgdA/KEDqsP3g1ESgLae2205ULw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="c45f79ea-d814-4943-994a-d700620b26ed" CvElementArea="26, 361, 458, 46" CvType="InputBox" DesignTimeRectangle="28, 363, 455, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl class='formTextLookupField' parentid='gwt' tag='INPUT' type='text' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3c0593b9-250a-4b93-89a6-dbfe176be6bb" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="c45f79ea-d814-4943-994a-d700620b26ed" CvTextArea="29, 335, 130, 16" CvTextArgument="Plano de contas:" CvType="Text" DesignTimeRectangle="30, 331, 390, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Plano de contas:' class='formLabelField' parentid='gwt' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='Plano de contas:' /&gt;" Guid="46123b0d-acfa-4865-9f6f-ea696a155100" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6c98f931919bf9bd869e9a3f3bd4141d.png" xmlns="">0m65dnPcRmUyBk5vrvcfRaQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

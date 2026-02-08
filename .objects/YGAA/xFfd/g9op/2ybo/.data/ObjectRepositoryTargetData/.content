@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9MfLpRYngES-zNCdge7zlQ" Reference="LQVFNAUqrUK2_b-wQBVgdA/2yboF2SVR0-sUdpZv4tdgw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app" DesignTimeRectangle="272, 655, 195, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='formMoneyField' parentid='gwt' tabindex='160' tag='INPUT' type='text' /&gt;" Guid="fa69a551-8a6d-4eba-935c-7fb637f8cc6a" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="274, 623, 195, 26" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Valor recebido:' class='formLabelField' parentid='gwt' tag='DIV' /&gt;" Guid="6efa6972-5606-4517-a854-509439f30739" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="88b848b324fa035bb547b128a0128f86.jpg" xmlns="">0UYAWVBUsHUyolAYuDHanaA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

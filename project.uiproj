@@ -1,0 +1,6 @@
+{
+  "Name": "P20268CONBANC",
+  "ProjectType": "Process",
+  "Description": "Automacão de Conciliação Bancaria",
+  "MainFile": "Main.xaml"
+}

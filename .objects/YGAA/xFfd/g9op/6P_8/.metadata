@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Botão",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "6P_8L8CWFEm1w5cI74bfww",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/6P_8L8CWFEm1w5cI74bfww",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/g9opA4C0CUy2OwlizhHgMA",
+  "Created": "2026-02-05T02:12:07.8621012Z",
+  "Updated": "2026-02-05T02:12:07.8621012Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

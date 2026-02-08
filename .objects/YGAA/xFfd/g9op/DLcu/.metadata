@@ -1,0 +1,13 @@
+﻿{
+  "Name": "DIV(3)",
+  "Type": "Element",
+  "Id": "DLcuxTAn-Em4w5ih6Zw1zw",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/DLcuxTAn-Em4w5ih6Zw1zw",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/g9opA4C0CUy2OwlizhHgMA",
+  "Created": "2026-02-01T20:58:56.0562603Z",
+  "Updated": "2026-02-01T20:58:56.0562603Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

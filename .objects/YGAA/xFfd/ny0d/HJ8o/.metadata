@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Confirmar",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "HJ8oK06vP0eGxHeOCHykwA",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/HJ8oK06vP0eGxHeOCHykwA",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/ny0dfUwq-U-KNVTPZQo8jg",
+  "Created": "2026-01-31T20:05:17.677525Z",
+  "Updated": "2026-01-31T20:05:17.677525Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

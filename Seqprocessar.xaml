@@ -1,0 +1,694 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Seqprocessar" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd2="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:str="clr-namespace:System.Text.RegularExpressions;assembly=System.Text.RegularExpressions" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_listaPlano" Type="InArgument(scg:List(x:String))" />
+    <x:Property Name="in_regexPlano" Type="InArgument(str:Regex)" />
+    <x:Property Name="in_dtPlano" Type="InArgument(sd:DataTable)" />
+  </x:Members>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.Text.Encoding.CodePages</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <Sequence sap:VirtualizedContainerService.HintSize="789.8000000000001,1973.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="662.4,48" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Processar Banco - Iniciado&quot;]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:LogMessage>
+    <Sequence sap2010:Annotation.AnnotationText="Processa as linhas os itens pendentes!" DisplayName="Seq_processar" sap:VirtualizedContainerService.HintSize="662.4,1853.6" sap2010:WorkflowViewState.IdRef="Sequence_6">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="var_totalLinhas" />
+        <Variable x:TypeArguments="x:String" Name="var_strCodigo" />
+        <Variable x:TypeArguments="str:Match" Name="var_matchPlano" />
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="int_varLinhaAtual" />
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="int_varItens" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard sap2010:Annotation.AnnotationText="Navegador Chrome" AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Chrome yampa - A Inteligência Financeira" HealingAgentBehavior="[UiPath.UIAutomationNext.Enums.NHealingAgentBehavior.RecommendationOnly]" sap:VirtualizedContainerService.HintSize="632,1756.8" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Never]" ScopeGuid="d697f0a9-5b52-4ce4-a983-bd699503de8a" Timeout="5" Version="V2" WindowResize="Maximize">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="632,1660" sap2010:WorkflowViewState.IdRef="Sequence_7">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="sd:DataTable" Default="[New System.Data.DataTable]" Name="ExtractDataTable" />
+                <Variable x:TypeArguments="x:Int32" Default="0" Name="varIndice" />
+              </Sequence.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <Sequence sap:VirtualizedContainerService.HintSize="601.6,48" sap2010:WorkflowViewState.IdRef="Sequence_38">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <uix:NSetText DisplayName="Set Text '17'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NSetText_1" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" Text="1" Version="V5">
+                  <uix:NSetText.Target>
+                    <uix:TargetAnchorable BrowserURL="run.yampa.app/home" CVScreenId="b655d3f6-4a06-45c8-8b9b-b3a51d13efb9" ContentHash="UOKAanNI_k2o4IDoaty6UQ" DesignTimeRectangle="576, 895, 31, 36" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='paginationPageTB' parentid='gwt' tag='INPUT' type='text' /&gt;" Guid="447d27ef-8dd2-4a73-a925-2b164cbdd58d" InformativeScreenshot="b63163c128b5e5edc16f257733140077.png" Reference="LQVFNAUqrUK2_b-wQBVgdA/w1vtioR1P0mN3VexFG8z3g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                  </uix:NSetText.Target>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </uix:NSetText>
+                <Assign sap2010:Annotation.AnnotationText="" DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="Assign_2">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:Int32">[int_varLinhaAtual]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:Int32">[2]</InArgument>
+                  </Assign.Value>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsAnnotationDocked">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Assign>
+                <Assign sap2010:Annotation.AnnotationText="" DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="Assign_1">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:Int32">[int_varItens]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:Int32">[Convert.ToInt32(var_totalLinhas)]</InArgument>
+                  </Assign.Value>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsAnnotationDocked">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Assign>
+                <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[ExtractDataTable]" DisplayName="Extract Table Data 'StatusData realizadaTip…'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='DATA'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='TIPO'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column2' Name='DESCRICAO'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column3' Name='VALOR'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='input' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column1' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='input' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column2' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='4' /&gt;&lt;webctrl tag='input' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column3' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='5' /&gt;&lt;webctrl tag='input' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NExtractData_4" InteractionMode="DebuggerApi" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" Version="V5">
+                  <uix:NExtractData.Target>
+                    <uix:TargetAnchorable BrowserURL="https://run.yampa.app/home#Bank_Reconciliation" DesignTimeRectangle="509, 223, 1420, 806" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='y-full-height' parentid='gwt' tag='DIV' /&gt;" Guid="0f42f46e-76ac-41a2-9d24-937630cf1d35" InformativeScreenshot="389f257a036093873e1c28c405f4c545.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                  </uix:NExtractData.Target>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </uix:NExtractData>
+              </Sequence>
+              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="[varIndice]" DataTable="[ExtractDataTable]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="601.6,1564" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+                <ui:ForEachRow.Body>
+                  <ActivityAction x:TypeArguments="sd:DataRow">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Corpo" sap:VirtualizedContainerService.HintSize="601.6,1492" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                      <Sequence.Variables>
+                        <Variable x:TypeArguments="x:String" Name="var_StraDescricaoNormalizada" />
+                        <Variable x:TypeArguments="sd:DataRow" Name="rowMatch" />
+                        <Variable x:TypeArguments="x:String" Default="RECEBIMENTO REDE ELO DB0101701993 REDECARD INSTITUICAO DE PAGAMENTO S.A. 01.425.787/0001-04" Name="var_strDescricao" />
+                        <Variable x:TypeArguments="x:String" Default="70,78" Name="var_strValor" />
+                        <Variable x:TypeArguments="x:String" Name="var_strHistorico" />
+                        <Variable x:TypeArguments="x:String" Name="var_strTipoEntradaSaida" />
+                        <Variable x:TypeArguments="x:String" Name="var_strValorRecebido" />
+                        <Variable x:TypeArguments="x:String" Name="var_atributeValue" />
+                      </Sequence.Variables>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <Sequence sap:VirtualizedContainerService.HintSize="571.2,48" sap2010:WorkflowViewState.IdRef="Sequence_39">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <Assign sap2010:Annotation.AnnotationText="Define a descrição da tabela para utilizar como seletor" DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="449.6,72.8" sap2010:WorkflowViewState.IdRef="Assign_3">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="x:String">[var_strDescricao]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="x:String">[CurrentRow("DESCRICAO").ToString]</InArgument>
+                          </Assign.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Assign>
+                        <Assign sap2010:Annotation.AnnotationText="Define o valor da coluna Valor da tabela para utilizar como seletor" DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="449.6,72.8" sap2010:WorkflowViewState.IdRef="Assign_4">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="x:String">[var_strValor]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="x:String">[CurrentRow("VALOR").ToString]</InArgument>
+                          </Assign.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Assign>
+                        <Assign DisplayName="Definir o valor da variável var_StraDescricaoNormalizada" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="Assign_6">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="x:String">[var_StraDescricaoNormalizada]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="x:String">[New String(System.Text.RegularExpressions.Regex.Replace(var_strDescricao.ToUpperInvariant().Trim(), "\s+", " ").Normalize(System.Text.NormalizationForm.FormD).Where(Function(c) System.Globalization.CharUnicodeInfo.GetUnicodeCategory(c) &lt;&gt; System.Globalization.UnicodeCategory.NonSpacingMark).ToArray())]</InArgument>
+                          </Assign.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Assign>
+                        <Assign DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="Assign_7">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="str:Match">[var_matchPlano]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="str:Match">[in_regexPlano.Match(var_StraDescricaoNormalizada)]</InArgument>
+                          </Assign.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Assign>
+                        <Assign DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="Assign_8">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="sd:DataRow">[rowMatch]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="sd:DataRow">[in_dtPlano.AsEnumerable().FirstOrDefault(Function(r) (New Object() {r(2), r(3), r(4), r(5), r(6)}).Any(Function(c) Not IsNothing(c) AndAlso c.ToString().Trim().Equals(var_matchPlano.Value.Trim(), StringComparison.OrdinalIgnoreCase)))]</InArgument>
+                          </Assign.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Assign>
+                      </Sequence>
+                      <TryCatch sap2010:Annotation.AnnotationText="Tentar processar a linha atual" DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="571.2,1396" sap2010:WorkflowViewState.IdRef="TryCatch_4">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <TryCatch.Try>
+                          <Sequence DisplayName="Tentar" sap:VirtualizedContainerService.HintSize="571.2,1179.2" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Entrada(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540.8,48" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="DebuggerApi" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" Text="[(varIndice + 1).ToString()]" Version="V5">
+                              <uix:NTypeInto.Target>
+                                <uix:TargetAnchorable BrowserURL="run.yampa.app" ContentHash="cTS1-p0nfUGmk98j1cMhhw" DesignTimeRectangle="576, 958, 31, 36" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='paginationPageTB' parentid='gwt' tag='INPUT' type='text' /&gt;" Guid="642d8b26-ed4b-4136-9314-50d2d6a496f6" InformativeScreenshot="2e73e54a301be4826d36c7564a17db46.jpg" Reference="LQVFNAUqrUK2_b-wQBVgdA/t8fcdGBLfUeimfGY3WGqjA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:NTypeInto.Target>
+                              <uix:NTypeInto.VerifyOptions>
+                                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                    <InArgument x:TypeArguments="x:Boolean" />
+                                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                    <InArgument x:TypeArguments="x:Double" />
+                                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                </uix:VerifyExecutionTypeIntoOptions>
+                              </uix:NTypeInto.VerifyOptions>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </uix:NTypeInto>
+                            <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="540.8,48" sap2010:WorkflowViewState.IdRef="SendHotkey_1" Key="enter" KeyModifiers="None" SpecialKey="True">
+                              <ui:SendHotkey.Target>
+                                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="b9637549-5906-412a-878d-d8f6fe4de6a0">
+                                  <ui:Target.TimeoutMS>
+                                    <InArgument x:TypeArguments="x:Int32" />
+                                  </ui:Target.TimeoutMS>
+                                  <ui:Target.WaitForReady>
+                                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                                  </ui:Target.WaitForReady>
+                                </ui:Target>
+                              </ui:SendHotkey.Target>
+                            </ui:SendHotkey>
+                            <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="540.8,48" sap2010:WorkflowViewState.IdRef="Delay_1">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </Delay>
+                            <uix:NGetText DisplayName="Get Text 'Lançamentos conciliados…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540.8,48" sap2010:WorkflowViewState.IdRef="NGetText_7" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" TextString="[var_atributeValue]" Version="V5">
+                              <uix:NGetText.Target>
+                                <uix:TargetAnchorable BrowserURL="run.yampa.app" ContentHash="anCGFynxHUSFCueRipG_PQ" DesignTimeRectangle="22, 550, 461, 33" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='y-field-label' css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='gwt' tag='DIV' /&gt;" Guid="8d188a4e-79b0-4a9c-b059-886bfa4e8f0d" InformativeScreenshot="515132c2cc4532b822da19ffd62e0e13.jpg" Reference="LQVFNAUqrUK2_b-wQBVgdA/3KxpZ3jQaUi5t_yHCfIb2A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:NGetText.Target>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </uix:NGetText>
+                            <If Condition="[var_atributeValue.TrimEnd.TrimStart = &quot;Lançamentos que deverão ser conciliados com a transação:&quot;]" sap:VirtualizedContainerService.HintSize="540.8,939.2" sap2010:WorkflowViewState.IdRef="If_3">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <If.Then>
+                                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="540.8,843.2" sap2010:WorkflowViewState.IdRef="Sequence_43">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uix:NClick ActivateBefore="True" sap2010:Annotation.AnnotationText="ANTES DE CLICAR VERIFICAR SE O BOTAO ESTA ATIVO" ClickType="Single" DisplayName="Click 'Novo lançamento'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="510.4,72.8" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" Timeout="5" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="run.yampa.app" ContentHash="F3FQUpZLCEePG6PdsjTVaQ" DesignTimeRectangle="150, 953, 200, 42" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' innertext='Novo lançamento' /&gt;" Guid="ec1ca88a-9a79-4b3a-8954-f8a165d667db" InformativeScreenshot="4d4ad599641a9f50ba38ad5ef775216e.jpg" Reference="LQVFNAUqrUK2_b-wQBVgdA/1rSRQzjvikyhbgfxvDyhmA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NClick.Target>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </uix:NClick>
+                                  <uix:NGetText DisplayName="Get Text 'Saída'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="510.4,48" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" TextString="[var_strTipoEntradaSaida]" Version="V5">
+                                    <uix:NGetText.Target>
+                                      <uix:TargetAnchorable BrowserURL="run.yampa.app" ContentHash="_aogeYyelUGVUYTxYeTIcA" DesignTimeRectangle="9, 160, 162, 54" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='formTitle' parentid='gwt' tag='DIV' aaname='*' css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' visibleinnertext='*' /&gt;" Guid="b0639a6a-9485-4e56-82b6-02f64b418544" InformativeScreenshot="d83babd3d777d1afb305e2aeed7c5e53.jpg" Reference="LQVFNAUqrUK2_b-wQBVgdA/wmoYSmsqtk-Yw6qn3QNKbA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NGetText.Target>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </uix:NGetText>
+                                  <If Condition="[var_strTipoEntradaSaida.Trim = &quot;Entrada&quot;]" sap:VirtualizedContainerService.HintSize="510.4,144" sap2010:WorkflowViewState.IdRef="If_2">
+                                    <If.Then>
+                                      <Sequence DisplayName="Entrada" sap:VirtualizedContainerService.HintSize="449.6,24" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <uix:NGetText DisplayName="Get Text 'Histórico'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" TextString="[var_strHistorico]" Version="V5">
+                                          <uix:NGetText.Target>
+                                            <uix:TargetAnchorable BrowserURL="run.yampa.app" DesignTimeRectangle="28, 465, 455, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='formTextLookupField' parentid='gwt' tabindex='130' tag='INPUT' type='text' /&gt;" Guid="69cf7e0f-03ce-4e89-b400-eb843a5ab452" InformativeScreenshot="b9f791df21b4f95567499a99507d0d5b.jpg" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target DesignTimeRectangle="30, 433, 188, 26" ElementType="Text" FullSelectorArgument="&lt;webctrl class='formLabelFieldSmaller' parentid='gwt' tag='DIV' /&gt;" Guid="d6481b73-1afc-45a3-aa77-5b4635156347" SearchSteps="Selector" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NGetText.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NGetText>
+                                        <uix:NGetText DisplayName="Get Text 'Valor recebido'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NGetText_3" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" TextString="[var_strValorRecebido]" Version="V5">
+                                          <uix:NGetText.Target>
+                                            <uix:TargetAnchorable BrowserURL="run.yampa.app" DesignTimeRectangle="272, 655, 195, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='formMoneyField' parentid='gwt' tabindex='160' tag='INPUT' type='text' /&gt;" Guid="fa69a551-8a6d-4eba-935c-7fb637f8cc6a" InformativeScreenshot="88b848b324fa035bb547b128a0128f86.jpg" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target DesignTimeRectangle="274, 623, 195, 26" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Valor recebido:' class='formLabelField' parentid='gwt' tag='DIV' /&gt;" Guid="6efa6972-5606-4517-a854-509439f30739" SearchSteps="Selector" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NGetText.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NGetText>
+                                      </Sequence>
+                                    </If.Then>
+                                    <If.Else>
+                                      <Sequence DisplayName="Saida" sap:VirtualizedContainerService.HintSize="449.6,24" sap2010:WorkflowViewState.IdRef="Sequence_42">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <uix:NGetText DisplayName="Get Text 'Histórico'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NGetText_4" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" TextString="[var_strHistorico]" Version="V5">
+                                          <uix:NGetText.Target>
+                                            <uix:TargetAnchorable BrowserURL="run.yampa.app" CVScreenId="27db3b67-f43a-4085-a192-cf85c72bc292" DesignTimeRectangle="28, 465, 455, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='formTextLookupField' parentid='gwt' tabindex='1130' tag='INPUT' type='text' /&gt;" Guid="3633eebf-a7c5-43a2-98c1-3c682723ac30" InformativeScreenshot="9b7eabbc69e29dcdec53dda08942d329.jpg" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target CVScreenId="27db3b67-f43a-4085-a192-cf85c72bc292" DesignTimeRectangle="30, 433, 188, 26" ElementType="Text" FullSelectorArgument="&lt;webctrl class='formLabelFieldSmaller' parentid='gwt' tag='DIV' aaname='Histórico:' /&gt;" Guid="f275a28b-dee1-4d2b-aad2-cc1c47669956" SearchSteps="Selector" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NGetText.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NGetText>
+                                        <uix:NGetText DisplayName="Get Text 'Valor recebido'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NGetText_5" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" TextString="[var_strValorRecebido]" Version="V5">
+                                          <uix:NGetText.Target>
+                                            <uix:TargetAnchorable BrowserURL="run.yampa.app" CVScreenId="d2885883-e418-4e14-b84a-042520fdbd7c" DesignTimeRectangle="272, 655, 195, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='formMoneyField' parentid='gwt' tag='INPUT' type='text' css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;input' idx='2' /&gt;" Guid="4a9d2d44-c1c3-4091-a67d-00a7abaf76ae" InformativeScreenshot="d2799c8ced619029e6b9dc51eedfe188.jpg" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target CVScreenId="d2885883-e418-4e14-b84a-042520fdbd7c" DesignTimeRectangle="274, 623, 195, 26" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Valor pago:' class='formLabelField' parentid='gwt' tag='DIV' /&gt;" Guid="284deb3f-6c98-4471-91c1-7bbf2d01e848" SearchSteps="Selector" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NGetText.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NGetText>
+                                      </Sequence>
+                                    </If.Else>
+                                  </If>
+                                  <Sequence DisplayName="Sequence - Processar Linha" sap:VirtualizedContainerService.HintSize="510.4,530.4" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <If Condition="[var_matchPlano.Success And (var_strHistorico.Contains(var_strDescricao)) And (var_strValor.Trim = var_strValorRecebido.Trim )]" sap:VirtualizedContainerService.HintSize="480,458.4" sap2010:WorkflowViewState.IdRef="If_1">
+                                      <If.Then>
+                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="480,362.4" sap2010:WorkflowViewState.IdRef="Sequence_32">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <Assign DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="Assign_5">
+                                            <Assign.To>
+                                              <OutArgument x:TypeArguments="x:String">[var_strCodigo]</OutArgument>
+                                            </Assign.To>
+                                            <Assign.Value>
+                                              <InArgument x:TypeArguments="x:String">[rowMatch("Código").ToString + " " + rowMatch("Nome").ToString]</InArgument>
+                                            </Assign.Value>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </Assign>
+                                          <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Digitar Plano de conta" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Plano de contas'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,72.8" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" Text="[rowMatch(&quot;Código&quot;).ToString.Replace(&quot;,&quot;, &quot;.&quot;)]" Timeout="5" Version="V5">
+                                            <uix:NTypeInto.Target>
+                                              <uix:TargetAnchorable BrowserURL="run.yampa.app/home" CVScreenId="c45f79ea-d814-4943-994a-d700620b26ed" ContentHash="LPZgouUL3E65bVsXRzUttA" CvElementArea="26, 361, 458, 46" CvType="InputBox" DesignTimeRectangle="28, 363, 455, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl class='formTextLookupField' parentid='gwt' tag='INPUT' type='text' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3c0593b9-250a-4b93-89a6-dbfe176be6bb" InformativeScreenshot="6c98f931919bf9bd869e9a3f3bd4141d.png" IsResponsive="True" Reference="LQVFNAUqrUK2_b-wQBVgdA/KEDqsP3g1ESgLae2205ULw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                                <uix:TargetAnchorable.Anchors>
+                                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                    <uix:Target CVScreenId="c45f79ea-d814-4943-994a-d700620b26ed" CvTextArea="29, 335, 130, 16" CvTextArgument="Plano de contas:" CvType="Text" DesignTimeRectangle="30, 331, 390, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Plano de contas:' class='formLabelField' parentid='gwt' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='Plano de contas:' /&gt;" Guid="46123b0d-acfa-4865-9f6f-ea696a155100" SearchSteps="FuzzySelector, CV" />
+                                                  </scg:List>
+                                                </uix:TargetAnchorable.Anchors>
+                                              </uix:TargetAnchorable>
+                                            </uix:NTypeInto.Target>
+                                            <uix:NTypeInto.VerifyOptions>
+                                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                  <InArgument x:TypeArguments="x:Boolean" />
+                                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                  <InArgument x:TypeArguments="x:Double" />
+                                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                              </uix:VerifyExecutionTypeIntoOptions>
+                                            </uix:NTypeInto.VerifyOptions>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </uix:NTypeInto>
+                                          <uix:NClick ActivateBefore="True" sap2010:Annotation.AnnotationText="Selecionar Plano de conta" ClickType="Single" DisplayName="Click '5.3.2 Bolsa de estágio'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,72.8" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" Timeout="5" Version="V5">
+                                            <uix:NClick.Target>
+                                              <uix:TargetAnchorable BrowserURL="run.yampa.app/home" CVScreenId="00c8d362-24b3-40af-836c-e61ca3c10a78" ContentHash="S50kdRtQMkSD5CMNL4_DSw" DesignTimeRectangle="31, 417, 248, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;webctrl class='suggestionItemBT' parentid='gwt' tag='BUTTON' visibleinnertext='*&quot; &amp; var_strCodigo &amp; &quot;*' /&gt;&quot;]" Guid="b81c0434-8c7f-4d76-8756-6160df559bd4" InformativeScreenshot="6bb062469a4b180e6b1770d98d38ddf2.png" Reference="LQVFNAUqrUK2_b-wQBVgdA/EUHH35mzIUGts5tzYMyzCA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                            </uix:NClick.Target>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </uix:NClick>
+                                          <uix:NClick ActivateBefore="True" sap2010:Annotation.AnnotationText="Salvar como recebido" ClickType="Single" DisplayName="Click 'Salvar como recebido'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,72.8" sap2010:WorkflowViewState.IdRef="NClick_17" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" Version="V5">
+                                            <uix:NClick.Target>
+                                              <uix:TargetAnchorable BrowserURL="run.yampa.app/home" CVScreenId="2cb15f67-9d1f-477e-9501-96d79762d8d7" ContentHash="bu4rC27LI0aOCJq_9KK4aQ" CvElementArea="162, 795, 204, 46" CvTextArea="177, 809, 171, 16" CvTextArgument="Salvar como recebido" CvType="Button" DesignTimeRectangle="164, 797, 200, 42" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Salvar como recebido' parentid='gwt' tag='BUTTON' /&gt;" Guid="6a5d3844-df70-42d3-b90e-fd7fdcce2b95" InformativeScreenshot="43d456ba0a67b0149c62a71360d83bfd.png" Reference="LQVFNAUqrUK2_b-wQBVgdA/dhdWt016Y0SRUjPLVpgDig" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                            </uix:NClick.Target>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </uix:NClick>
+                                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Botão'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NClick_10" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d697f0a9-5b52-4ce4-a983-bd699503de8a" Version="V5">
+                                            <uix:NClick.Target>
+                                              <uix:TargetAnchorable BrowserURL="run.yampa.app/home" CVScreenId="8a2ed799-bc49-4ba8-b79c-6e7e2cd5d566" ContentHash="BMx5vUFHFEe5-FF8Vaa4Hw" DesignTimeRectangle="682, 894, 44, 37" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='paginationNextBT' parentid='gwt' tag='BUTTON' /&gt;" Guid="57867152-67d3-4dcb-a9bc-a590ed5a490e" InformativeScreenshot="8353d5e9258389f4434976c725e681e8.png" Reference="LQVFNAUqrUK2_b-wQBVgdA/6P_8L8CWFEm1w5cI74bfww" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                            </uix:NClick.Target>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </uix:NClick>
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,24" sap2010:WorkflowViewState.IdRef="Sequence_33">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                  </Sequence>
+                                </Sequence>
+                              </If.Then>
+                              <If.Else>
+                                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,24" sap2010:WorkflowViewState.IdRef="Sequence_44">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </Sequence>
+                              </If.Else>
+                            </If>
+                          </Sequence>
+                        </TryCatch.Try>
+                        <TryCatch.Catches>
+                          <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                            <ActivityAction x:TypeArguments="s:Exception">
+                              <ActivityAction.Argument>
+                                <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                              </ActivityAction.Argument>
+                              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="480,24" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Sequence>
+                            </ActivityAction>
+                          </Catch>
+                        </TryCatch.Catches>
+                        <TryCatch.Finally>
+                          <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="449.6,24" sap2010:WorkflowViewState.IdRef="Sequence_26">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Sequence>
+                        </TryCatch.Finally>
+                      </TryCatch>
+                    </Sequence>
+                  </ActivityAction>
+                </ui:ForEachRow.Body>
+              </ui:ForEachRow>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="TIp55VtASke7JscUF1EO-w" IconBase64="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" InformativeScreenshot="a1be1d9e876c7be2213d8ea691c77cda.jpg" Reference="LQVFNAUqrUK2_b-wQBVgdA/g9opA4C0CUy2OwlizhHgMA" Selector="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" Url="https://run.yampa.app/home#Bank_Reconciliation" Version="V2">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+            <uix:TargetApp.WorkingDirectory>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.WorkingDirectory>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uix:NApplicationCard>
+    </Sequence>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="662.4,48" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Processar Banco - Finalizado&quot;]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:LogMessage>
+  </Sequence>
+</Activity>

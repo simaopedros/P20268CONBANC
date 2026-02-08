@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VVG8fhR2ZUOtsF82eXOg4g" Reference="LQVFNAUqrUK2_b-wQBVgdA/i_YGmPi9Qka-KhocDFD-YA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="a85ec127-0e3f-4bba-abcb-68155eebd9c8" CvElementArea="550, 308, 836, 46" CvType="InputBox" DesignTimeRectangle="550, 311, 838, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl class='y-combo-box-field y-field y-flex y-combo-box-field-readonly' parentid='gwt' tag='INPUT' type='text' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="31247c52-9192-462d-80ff-fecc515a33c5" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="a85ec127-0e3f-4bba-abcb-68155eebd9c8" CvTextArea="549, 282, 157, 16" CvTextArgument="Selecione um banco" CvType="Text" DesignTimeRectangle="550, 279, 838, 32" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='y-field-label' parentid='gwt' tag='DIV' type='' aaname='Selecione um banco' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Selecione um banco' /&gt;" Guid="92460fbf-e824-49fa-a9ee-0de0220915cb" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b775cc41e391292a7796b53613a9bab0.png" xmlns="">0lZMxTUUF80OoqQDSvqGyKA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

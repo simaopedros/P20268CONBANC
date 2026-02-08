@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FMDufGhznEypOIjhiP0hEg" Reference="LQVFNAUqrUK2_b-wQBVgdA/l7YsAW3X6kSgJIwKcZ_H4Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="69f2b0e0-823c-4a31-bd12-d7dd3095c5bd" CvElementArea="1471, 834, 111, 34" CvTextArea="1508, 843, 36, 15" CvTextArgument="Abrir" CvType="Button" DesignTimeRectangle="1473, 836, 110, 33" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Abrir' /&gt;" Guid="c56c89b6-398a-461b-a3bf-fd7c427f9d90" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Abrir' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6579ab4aedb4d4738d737f638509f01a.png" xmlns="">0Ik0m0Vx9DkmbJp1xFm09qg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

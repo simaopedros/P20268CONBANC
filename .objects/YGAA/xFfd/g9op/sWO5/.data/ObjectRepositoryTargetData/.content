@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jRPH4rbFXkGQoAVhX12LrQ" Reference="LQVFNAUqrUK2_b-wQBVgdA/sWO55SOGQkGG-PfxLEzF0w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" DesignTimeRectangle="509, 378, 1407, 55" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;webctrl class='bankReconciliationTransactionsTableItem' idx='&quot;+int_varPosicaoClick.ToString+&quot;' parentid='gwt' tag='DIV' /&gt;&quot;]" Guid="adb75e22-87f5-4846-bb7e-6496271c48f1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="7c9577557e556a32ed6e18effe6669c6.png" xmlns="">0UPeIJqx-A0qG33tPieOCvg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

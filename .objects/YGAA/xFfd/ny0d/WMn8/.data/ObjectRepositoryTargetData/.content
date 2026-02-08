@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OsPJOj0eW0KiP146ZV_zmw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/login" CVScreenId="c0fe8583-b10c-44dd-b293-8ef3d35c9388" CvElementArea="1021, 467, 583, 58" CvType="InputBox" DesignTimeRectangle="1023, 470, 580, 54" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='email' class='sc-kdBSHD cyNDOI email' placeholder='nome@yampa.com.br' aaname='Login:' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ef2a79d2-7980-4da1-8efa-252f46f70c9b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c0fe8583-b10c-44dd-b293-8ef3d35c9388" CvElementArea="1021, 467, 583, 58" CvTextArea="1021, 440, 52, 21" CvTextArgument="Login:" CvType="InputBox" DesignTimeRectangle="1023, 437, 580, 87" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='email' class='sc-esYiGF fnRTvn' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Login:' /&gt;" Guid="e4e2f615-40eb-4ef7-a99f-420dfecba19f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5bd7e87b0616670246eb0cb9552ce909.png" xmlns="">0F8x3SOE2Z0O0o4rviWBrZw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

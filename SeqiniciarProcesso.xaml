@@ -1,0 +1,237 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="SeqiniciarProcesso" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uast="clr-namespace:UiPath.Activities.System.Text;assembly=UiPath.System.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="arg_outBanco" Type="OutArgument(x:String)" />
+    <x:Property Name="arg_outCaminhoArquivo" Type="OutArgument(x:String)" />
+  </x:Members>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Semantic.Activities</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Activities.System.Text</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="789.8000000000001,648.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="510.4,48" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Selcionar Arquivo - Iniciado&quot;]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:LogMessage>
+    <Sequence sap2010:Annotation.AnnotationText="INICIALIZAÇÃO DO PROCESSO" DisplayName="Seq_iniciarProcesso" sap:VirtualizedContainerService.HintSize="510.4,528.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="str_varCaminhoFile" />
+        <Variable x:TypeArguments="x:String" Name="var_StrNomeArquivo" />
+        <Variable x:TypeArguments="scg:IEnumerable(x:String)" Name="var_arrNomeArquivo" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:SelectFile InitialDirectory="{x:Null}" Multiselect="{x:Null}" SelectedFiles="{x:Null}" DisplayName="Browse For File" Filter="All files (*.*)|*.*" sap:VirtualizedContainerService.HintSize="480,48" sap2010:WorkflowViewState.IdRef="SelectFile_1" SelectedFile="[arg_outCaminhoArquivo]" />
+      <Sequence sap:VirtualizedContainerService.HintSize="480,216" sap2010:WorkflowViewState.IdRef="Sequence_4">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <Assign DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="Assign_2">
+          <Assign.To>
+            <OutArgument x:TypeArguments="x:String">[var_StrNomeArquivo]</OutArgument>
+          </Assign.To>
+          <Assign.Value>
+            <InArgument x:TypeArguments="x:String">[System.IO.Path.GetFileName(arg_outCaminhoArquivo)]</InArgument>
+          </Assign.Value>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Assign>
+        <uast:SplitText DisplayName="Split Text" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="SplitText_1" Results="[var_arrNomeArquivo]" Separator="-" SeparatorKey="Custom" Source="[var_StrNomeArquivo]">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </uast:SplitText>
+        <Assign DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="Assign_3">
+          <Assign.To>
+            <OutArgument x:TypeArguments="x:String">[arg_outBanco]</OutArgument>
+          </Assign.To>
+          <Assign.Value>
+            <InArgument x:TypeArguments="x:String">[var_arrNomeArquivo(1) &amp; "/" &amp; var_arrNomeArquivo(2)]</InArgument>
+          </Assign.Value>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Assign>
+      </Sequence>
+      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Chrome yampa - A Inteligência Financeira do s" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="480,168" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.IfNotOpen]" ScopeGuid="48c68ab6-db5d-471e-8f36-3ad364e308f3" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'BUTTON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="48c68ab6-db5d-471e-8f36-3ad364e308f3" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="run.yampa.app/home" CVScreenId="4f7f9f7b-bd52-4dc9-bdbd-0a39d9295fd3" ContentHash="hhnYyF8aaUehWA6sHAFutw" CvElementArea="21, 503, 49, 50" CvType="Icon" DesignTimeRectangle="18, 502, 52, 53" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='reconcileBT' tag='BUTTON' /&gt;" Guid="fbf098f3-7feb-4916-af98-7479ae825235" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADgAAAA5CAYAAABj2ui7AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAATISURBVGhD7Zr7UxNHHMD9+xpKNbk04pDD8BIGxoIZHAXTDkhRxyIShwYUDY8YQZSHaEFsxhelDoyIUxQKyqP4wlHb6Ux//na+e9nL3i4hB3chOSY/fCbh9rub/WT3bne/Yc+7T//BbmYPf2G3kRG0OhlBq5MRtDoZQTNY/fAPhK4Pw/Has1Du9UFzaydMv1gS4pJBUgWX332BYHgQXHIJfGXPVcn+9iB5/b6hCSZnFoR6ZpIUwaU3X+BSVx9I7mIikuWUNYIx0TzyWnOyMWmipgq+/usTtHX0gj2nUJD5OjpqB/LLlb+dipzyXimrOfkTPHk2L7RrBFMEUaylPQz2nAIyWjYpNmIoku08CGf97fBi8Q2JvzEcAU+JVynnYvH1qO+UaaKGBP9cWQd/Wxfs219AOpflcKudzZJk+MblgeZAJ8wvvRfqIkOjD6GovEqJd8RE6ZT2VtfDxNOXQr2tsC1B7HBToIMIoJiNFXO4iTCO6OLqR6HuRoxEJqCkolqtH/uSlPcVx2rh8eQfQj09bEnw5au3cK4lqE4nVgyxHygkDxd8yPB19TD2YBLKvD7SFtu2LSpaebwOIuPTQr3N0C049XyRfAjeT6wUxekuJtO1NdhjGJya2S6P8BmU1mCv0L946Bb8+XJY8+Tj2bs/H6TcItPg29d8lssj9C8eugVb2q9uKriT7MspEPoXD92CM3MrUBp9EKSa7t5hoX/x0C1oVTKCVsewIK6Nob7bMDO3LJTxPHryHHoH7pJTBl+WLAwJ4k6F7mbw5scHER9DGfjlPonJdubBoYpqoTxZGBIcn5rVPN1uj40LMRTck9JzIMKXJwtDgrg/ZAVv3X0kxFDOBzrVY5FewXsPp6C0sppkBPgyveyYoN4RXFz5CBcuhqBnYBR+ONVMYq+E+oU4vaSdIMZheVfPkFC2HXZMUO8UxWOYt+ZHmJ59LZRth7QTxOwAfw3Zbs4m7QRZlt5+hsuhm5BbeJjUKSirgvDNESFuM8wVHE0gGM2iJRJUUiHd5AhGM28UXHOl3GIi/mpt49FmMVfQ4AhiJgCPZViOOR22bR6a8wmGB4R2WAwJzi6saT70t6lZIYbScW1Qybg5ZMjxlAnlSOBKD2RJic+cmhyQJEPfrV+FtiiGBJGrN+5A5bG6hGmE1fd/Q92ZCyT2we/PhHKErnvxwC8I70OcDe6iwyQphUsPLi18WxTDgmaymSDee1W+BnVXg7sc5bpsXUFXXqkiIeXBifpGTSxm73B6pu0I4vEK7537E7HpWnfGr8r1Dd0j13BZqD3t19S91j+ixqGg/2K30D4lZYL40MEOsp2jT1AE05R8HQSXB83UlWQizMdRUiaIOxPMgUYeP1WvXR8cIyl8vN/kwu/IesjWwd8VWTlKZDzWBk/KBBeW14kgjiS9htNVHRmnDJ7SIzAX/V3jdFObIEbB5Ypvn5IyQQR3KnwHcY1kpx8vw2Kzu6HsyAmhXZaUCmJ+BkeRPTn031FSG3pJtAlPqWA8fPXnBJGNwIMxX5cnLQXX1v+Fo74GQYiloTEg1NuItBSk4Kl+rytf3XjbHPgr1iEyjfnYeKS1IDK//IE8QfHfT/BH1ZUt5lTTXtAoGUGrkxG0OhlBq7PrBf8HzD6gM4pdXCcAAAAASUVORK5CYII=" InformativeScreenshot="259ec01cf4563c92f7f9c9d1afb73dac.png" Reference="LQVFNAUqrUK2_b-wQBVgdA/ffD5d8BfpEW33rr6GVVI4g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset X="-3" />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </uix:NClick>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="Kg-AdpkzjkqocoeTd9n_bw" IconBase64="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" InformativeScreenshot="6253a75e26b4f70e4debbe5f75140549.jpg" Reference="LQVFNAUqrUK2_b-wQBVgdA/ny0dfUwq-U-KNVTPZQo8jg" Selector="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" Url="https://run.yampa.app/*" Version="V2">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+            <uix:TargetApp.WorkingDirectory>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.WorkingDirectory>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="510.4,48" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Selcionar Arquivo - Finalizado&quot;]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:LogMessage>
+  </Sequence>
+</Activity>

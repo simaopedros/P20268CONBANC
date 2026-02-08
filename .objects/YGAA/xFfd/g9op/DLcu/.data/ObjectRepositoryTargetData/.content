@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YuaWX-N8K0uwGEI9GRXpcQ" Reference="LQVFNAUqrUK2_b-wQBVgdA/DLcuxTAn-Em4w5ih6Zw1zw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="c1c914f6-0dce-4b61-ae27-64fa8c2eb122" DesignTimeRectangle="528, 594, 46, 46" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='DIV' uipath-html-title='Lançamento não localizado' /&gt;" FuzzySelectorArgument="&lt;webctrl uipath-html-title='Lançamento não localizado' /&gt;" Guid="8accdf1b-42db-4159-b10c-60443118a062" ImageAccuracyArgument="0.64" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAJzSURBVGhD7ZdNKwVRGMcviYgiWcjrQgofQLJgaYfyUqJkYeEjUFZWbJRvICsLC0sbUddWspCEkpWFLCjl5a+n03Rnnucc58zMuRM1v/qX7vnPeX7Gde+ZAv4pBf7CfyEXz5pcPGty8azJxSN8fQHFInB2Bnx/81Uv+Bf//ATGxoBCQWViQv0invEvvrlZkg6ytcVbqfEr/vQENDRIcXqN1jziV3xxUUoHWVri7VT4Ez8/l7LhVFSojif8iQ8OSlke6njCj/jurpQ0ZW+PX52I9OJvb0BLixQ0pbVVXZOS9OKrq1KO3hIjIyq6t9DaGt8lNunE7+6Aqqqo1PAwbwFDQ9FOdTVwf89bsUgnPj4u7yZJcnR3fXKSt2KRXPzoSMpQBgZ4E+jrkz3KyQlvOpNMnM4jPT1ShNLRwdtAW5vsUfr71V4JSCa+vS0lgjQ28jZQXy97QXZ2eNuJ+OLPz/rzSJDKymifToa8E05Tk9ozJvHFl5flcJ7X11L/5UWu86yshCc4EU/84kIO1eXmpnTN1ZVc56G/0uVleJKVeOL0Gc2H6tLZWfoCop/5ui6jo3zar7iL7+/LYabMzgK3typTU3LdlIMDPtWIm/j7O9DeLgfpQp/Z4Ue1jw+gu1v2dOnqUrMccBNfX5dDTJmb41cDMzOyZ8rGBr9ai1384UGdLfgAU3p7o0/2dPdNX1a61NYCj49hAy128YUFubkt8/PqEHV9DUxPy3VbHB7z7OJ1dXLjcqe5mVsI7OJ09uAblzu6gxrDLn54qL4g+OblSk0NcHrKLQR2cYI+j4+Ps4nDPybhJv4HycWzJhfPmlw8a3LxrPkBoKGnSDUmMGcAAAAASUVORK5CYII=" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="2">
+          <Target CVScreenId="c1c914f6-0dce-4b61-ae27-64fa8c2eb122" DesignTimeRectangle="895, 596, 877, 42" ElementType="InputBox" Guid="35ad7996-aed7-4975-9056-e587bbfe7e20" />
+          <Target CVScreenId="4599eac4-f5fa-4427-a5f4-e431f7ade87c" DesignTimeRectangle="1782, 592, 129, 47" ElementType="InputBox" FullSelectorArgument="[String.Format( &quot;&lt;webctrl tag='DIV' class='y-table-column' parentid='gwt' text='{0}' /&gt;&quot;)]" FuzzyMatches="10000" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl class='y-table-column' matching:class='fuzzy' fuzzylevel:class='0.0' parentid='gwt' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='DIV' check:text='{0}' /&gt;&quot;, var_strValor)]" Guid="ab812bcf-089f-4c8e-b710-2d43e590f453" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="var_strValor" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

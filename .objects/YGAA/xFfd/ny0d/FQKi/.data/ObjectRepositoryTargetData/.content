@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Hi2xx9muoEKrHhbqAkB6bw" Reference="LQVFNAUqrUK2_b-wQBVgdA/FQKipQp0y0izpQaqSn2uRA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="570b7597-b988-45ad-a9f0-056a7ce87fe6" CvTextArea="566, 480, 85, 17" CvTextArgument="AGS - Itaú" CvType="Text" DesignTimeRectangle="569, 466, 819, 53" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;webctrl aaname='&quot; &amp; arg_inBanco.TrimStart.TrimEnd &amp; &quot;' class='y-combo-box-label' parentid='gwt' tag='DIV' /&gt;&quot;]" Guid="f7ac7ba0-7efd-4d7a-96b6-4c2a59479181" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="70ac9617b29be9af4df7928a376ba968.png" xmlns="">0cC_zyUB8gUqRAOjNf5z8cg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

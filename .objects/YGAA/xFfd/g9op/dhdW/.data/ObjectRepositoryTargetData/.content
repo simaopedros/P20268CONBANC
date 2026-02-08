@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bu4rC27LI0aOCJq_9KK4aQ" Reference="LQVFNAUqrUK2_b-wQBVgdA/dhdWt016Y0SRUjPLVpgDig" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="2cb15f67-9d1f-477e-9501-96d79762d8d7" CvElementArea="162, 795, 204, 46" CvTextArea="177, 809, 171, 16" CvTextArgument="Salvar como recebido" CvType="Button" DesignTimeRectangle="164, 797, 200, 42" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Salvar como recebido' parentid='gwt' tag='BUTTON' /&gt;" Guid="6a5d3844-df70-42d3-b90e-fd7fdcce2b95" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="43d456ba0a67b0149c62a71360d83bfd.png" xmlns="">01VTZo2rlakaXmbdTKqcsQQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

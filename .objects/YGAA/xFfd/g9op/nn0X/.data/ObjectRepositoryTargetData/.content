@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lV26HKK7DUC5isWBOeOt5Q" Reference="LQVFNAUqrUK2_b-wQBVgdA/nn0XpoqSYEO8fEaTITXUiQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="478d5ac1-85a1-448d-b7b5-d5026c052180" DesignTimeRectangle="528, 351, 46, 46" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;webctrl class='bankReconciliationTransactionsTableItem' idx='&quot;+int_varPosicaoClick.ToString+&quot;' parentid='gwt' tag='DIV' /&gt;&quot;]" Guid="86ff8815-78bc-43b3-9cd8-c9551ac084af" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAJzSURBVGhD7ZdNKwVRGMcviYgiWcjrQgofQLJgaYfyUqJkYeEjUFZWbJRvICsLC0sbUddWspCEkpWFLCjl5a+n03Rnnucc58zMuRM1v/qX7vnPeX7Gde+ZAv4pBf7CfyEXz5pcPGty8azJxSN8fQHFInB2Bnx/81Uv+Bf//ATGxoBCQWViQv0invEvvrlZkg6ytcVbqfEr/vQENDRIcXqN1jziV3xxUUoHWVri7VT4Ez8/l7LhVFSojif8iQ8OSlke6njCj/jurpQ0ZW+PX52I9OJvb0BLixQ0pbVVXZOS9OKrq1KO3hIjIyq6t9DaGt8lNunE7+6Aqqqo1PAwbwFDQ9FOdTVwf89bsUgnPj4u7yZJcnR3fXKSt2KRXPzoSMpQBgZ4E+jrkz3KyQlvOpNMnM4jPT1ShNLRwdtAW5vsUfr71V4JSCa+vS0lgjQ28jZQXy97QXZ2eNuJ+OLPz/rzSJDKymifToa8E05Tk9ozJvHFl5flcJ7X11L/5UWu86yshCc4EU/84kIO1eXmpnTN1ZVc56G/0uVleJKVeOL0Gc2H6tLZWfoCop/5ui6jo3zar7iL7+/LYabMzgK3typTU3LdlIMDPtWIm/j7O9DeLgfpQp/Z4Ue1jw+gu1v2dOnqUrMccBNfX5dDTJmb41cDMzOyZ8rGBr9ai1384UGdLfgAU3p7o0/2dPdNX1a61NYCj49hAy128YUFubkt8/PqEHV9DUxPy3VbHB7z7OJ1dXLjcqe5mVsI7OJ09uAblzu6gxrDLn54qL4g+OblSk0NcHrKLQR2cYI+j4+Ps4nDPybhJv4HycWzJhfPmlw8a3LxrPkBoKGnSDUmMGcAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Image" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="675, 397, 607, 487" ElementType="InputBox" FullSelectorArgument="[&quot;&lt;webctrl class='bankReconciliationTransactionsTableItem' idx='&quot;+int_varPosicaoClick.ToString+&quot;' parentid='gwt' tag='DIV' /&gt;&quot;]" Guid="8fed12b8-8dd2-43dc-b546-7855d2fc4d3e" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

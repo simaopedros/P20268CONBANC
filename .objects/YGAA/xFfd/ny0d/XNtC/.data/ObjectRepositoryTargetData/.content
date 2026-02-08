@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zjhSR7ncyECO-jtGGhUyBg" Reference="LQVFNAUqrUK2_b-wQBVgdA/XNtC0RkqQ0iJ9KHVeiHccQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="a7962fff-6827-407a-a825-469caaf1ab02" DesignTimeRectangle="675, 459, 607, 69" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;webctrl class='bankReconciliationTransactionsTableItem' idx='&quot;+(int_varPosicaoClick+1).ToString+&quot;' parentid='gwt' tag='DIV' /&gt;&quot;]" FuzzySelectorArgument="&lt;webctrl type='' class='NM263ED-j-t' parentid='middleBody' tag='DIV' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="e4eef255-9fce-4a8f-b91c-33505285bf7c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5cf21e2faec5b79c375027639dd7d690.png" xmlns="">03CKHjooOHUmuaD_q0W8vGg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

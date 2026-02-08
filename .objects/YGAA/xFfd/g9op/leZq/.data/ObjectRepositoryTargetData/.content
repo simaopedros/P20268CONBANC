@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="E4NCpG4eDEuezgdRifBppg" Reference="LQVFNAUqrUK2_b-wQBVgdA/leZqd4xYSUyzGGMP7dv34g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app" CVScreenId="38673d05-7e24-4efa-9629-48f7ac61ec60" DesignTimeRectangle="528, 272, 46, 46" ElementVisibilityArgument="Interactive" Guid="09dbe5e6-c101-4157-a897-7aeb15d69880" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAALeSURBVGhD7ZdPaNNQHMe7MqfTyRxDpG7zD+rEHUWG7qDgxT/oJropQ2V68OBJwYsK7qAgehFEPAkiOymITPTgwT8DJ6KiQ1DRtjZdu7ayWlhb19mm7ZP3oGV535cladLgIIcPlLzv7/f7JKTJi8v7K0/mIy7+wHzBEbcbR9xuHHG7ccQVRHMk9OQ1CT0dJd6YjOsWYL14JEumd+4ixOVipPf0sBOBnEksF48PXitLl4gPXoecWSwV//k1RgoNS0GcHqNrfN4MloonjwyAdIlk/0nIm8Ey8fHnH0FWQU0Ny/B1lWKZ+MzmTpTloBm+rlIsEY/dugeSasRuD0F9JZgW90kpkm9eDoJqyCs8rIbvYxTT4okzF0CO3hKZbdsZolsocfYi9DGKKXHpvY8Ua2sVUpnOLsjNbNmqyBQX1BHpgx9yRjAl/md3N1xNKsnnRFc9vfcA5IxQsfjEg2cgQ8lu7IBsdsMmyFHCw68gq5fKxCNZklu7HkQo8so2yMueFsixk2zvYL34vB4qEp+8cgMkShQal0G+sKQBciUmr96EvB4Mi/t/xIX7kTJut7ImmsPMLAqNTawnP0cLw+JTx0/BcB5/IFnO+70JWOeZOnEa5mhhSHz85RgMFSG9/V6uCY5+gXXA7SbBkc8wby4MidNnNAwVILesKr+A6G9+XUSmawfMmwvd4tE792GYGqmew0R652Wk9x2CdTWidx/CXDV0iftC00T2tMIgEfSZPftTzTfxl+Ta1kBOhNy6ms3i54vQJZ44dwmGqJE62A/16e4+yKnx+/xlqBehKR74JLG9BT9Ajey6duWXfTSn+rISUVxUTwJj4+DBoyme6jsGzbVI9R5lm6jgm28kvb8X1rXQ85mnKV6sXwyNq02+qRk8eDTF6d6Db1xtRBs1Hk3xyNAwe0HwzatFsW4hCT8eAQ8eTXEKfR6HH72wBT1/TIou8f8RR9xuHHG7ccTtxhG3m38BSgZtg9NFVQAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Image" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="38673d05-7e24-4efa-9629-48f7ac61ec60" CvElementArea="891, 273, 883, 42" CvType="InputBox" DesignTimeRectangle="895, 274, 877, 42" ElementType="InputBox" FullSelectorArgument="[string.Format(&quot;&lt;webctrl aaname='{0}' parentid='gwt' tag='INPUT' type='text' /&gt;&quot;, var_strDescricao)]" Guid="2ea2da15-305f-4213-84e9-88a22e36a30e" SearchSteps="Selector, CV" />
+          <Target CVScreenId="588cada7-1dae-483d-870d-9661d3fef17a" CvElementArea="1783, 271, 129, 47" CvTextArea="1822, 285, 47, 18" CvTextArgument="[string.Format(&quot;{0}&quot;, var_strValor)]" CvType="Button" DesignTimeRectangle="1780, 268, 136, 55" ElementType="InputBox" FullSelectorArgument="&lt;webctrl class='y-table-column' idx='4' parentid='gwt' tag='DIV' /&gt;" Guid="0d9ad9cc-0d49-4ac1-9f02-5ed9ec27aa2d" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="40077ba24df2fbf991363d56df2e226e.png" xmlns="">0F-NznbLjhkS8N1WvBY0eDA</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="2">
+      <ObjectRepositoryVariableData DefaultValue="RECEBIMENTO REDE ELO DB0101701993 REDECARD INSTITUICAO DE PAGAMENTO S.A. 01.425.787/0001-04" Name="var_strDescricao" />
+      <ObjectRepositoryVariableData DefaultValue="700,00" Name="var_strValor" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

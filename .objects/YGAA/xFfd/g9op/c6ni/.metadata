@@ -1,0 +1,13 @@
+﻿{
+  "Name": "03112025RECEBIMENTO R…(2)",
+  "Type": "Element",
+  "Id": "c6niX_Rm0U2qQ5P5rEt6Pg",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/c6niX_Rm0U2qQ5P5rEt6Pg",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/g9opA4C0CUy2OwlizhHgMA",
+  "Created": "2026-02-07T22:11:24.4602618Z",
+  "Updated": "2026-02-07T22:11:24.4602618Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

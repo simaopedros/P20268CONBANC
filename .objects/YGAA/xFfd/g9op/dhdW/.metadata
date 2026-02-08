@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Salvar como recebido",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "dhdWt016Y0SRUjPLVpgDig",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/dhdWt016Y0SRUjPLVpgDig",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/g9opA4C0CUy2OwlizhHgMA",
+  "Created": "2026-02-01T22:14:01.2657052Z",
+  "Updated": "2026-02-01T22:14:01.2657052Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

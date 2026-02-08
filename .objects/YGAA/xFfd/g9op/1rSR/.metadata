@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Novo lançamento",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "1rSRQzjvikyhbgfxvDyhmA",
+  "Reference": "LQVFNAUqrUK2_b-wQBVgdA/1rSRQzjvikyhbgfxvDyhmA",
+  "ParentRef": "LQVFNAUqrUK2_b-wQBVgdA/g9opA4C0CUy2OwlizhHgMA",
+  "Created": "2026-02-01T21:52:23.788744Z",
+  "Updated": "2026-02-01T21:52:23.788744Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

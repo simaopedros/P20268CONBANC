@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vAhmdlYTV0Cioz2c2eLfVw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="run.yampa.app/home" CVScreenId="43c62c23-0483-4aa2-93c5-575e2f904d4e" CvElementArea="525, 944, 206, 62" CvType="Button" DesignTimeRectangle="650, 963, 36, 26" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='paginationPagesLB' parentid='gwt' tag='DIV' /&gt;" Guid="5bcf6365-d4fd-430f-a94f-3bc4b1668769" ScopeSelectorArgument="&lt;html app='chrome.exe' title='yampa - A Inteligência Financeira do seu negócio' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1e4f65263caece61ddc8713557910e2d.png" xmlns="">0Lu0XxJLBTk25S-_C2RKSbQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
